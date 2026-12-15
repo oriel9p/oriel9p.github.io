@@ -1,0 +1,9 @@
+<style>
+  .conf-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0.5em 0 1.5em}
+  .conf-grid a{display:block;line-height:0}
+  .conf-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid #e5e5e5}
+  @media (max-width:600px){.conf-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+<div class="conf-grid">
+{% for i in (1..5) %}  <a href="/images/conferences/conf-{{ i }}.jpg"><img src="/images/conferences/conf-{{ i }}.jpg" alt="Conference photo {{ i }}" loading="lazy" onerror="this.parentNode.style.display='none'"></a>
+{% endfor %}</div>
