@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-![Myoglobin ribbon structure](/images/myoglobin-ribbon.png){: .align-right width="260px"}
+<img src="/images/pixel-oriel.svg" alt="8-bit pixel art of Oriel at a laptop" class="align-right" width="172" height="147" style="margin-left:1em">
 
 🧑‍🔬 I'm a **Research Scientist at [OriginAI](https://www.originai.co)**.
 
@@ -61,5 +61,3 @@ Mini-me as CEO, and agent teams that read papers, write code, run experiments an
 ## 📘 Teaching Experience
 
 * Intro to Computer Science in Python · C for Mechanical Engineering · Intro to Python · Data Structures in Java
-
-<p style="font-size:.75em;color:#888">Myoglobin ribbon image: public domain, via Wikimedia Commons (based on PDB entry 1MBO).</p>
