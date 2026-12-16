@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-<img src="/images/pixel-oriel.svg" alt="8-bit pixel art of Oriel at a laptop" class="align-right" width="172" height="147" style="margin-left:1em">
+<img src="/images/pixel-oriel.svg" alt="8-bit pixel art of Oriel writing on a blackboard" class="align-right" width="208" height="172" style="margin-left:1em">
 
 🧑‍🔬 I'm a **Research Scientist at [OriginAI](https://www.originai.co)**.
 
