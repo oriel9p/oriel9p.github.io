@@ -52,10 +52,6 @@ The dynamics of over-optimizing proxy rewards in reinforcement learning based po
 <p style="font-size:.8em;color:#666;margin-top:-.5em">Left: the proxy reward keeps climbing for over-optimized runs, long after real capability stops improving. Right: the same runs, measured by how often the policy exploits the reward instead of solving the task.</p>
 <style>.fig-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:1em 0}.fig-row figure{margin:0}.fig-row img{width:100%;height:auto}@media (max-width:700px){.fig-row{grid-template-columns:1fr}}</style>
 
-## 🏢 The Lab
-
-Mini-me as CEO, and agent teams that read papers, write code, run experiments and fight Overleaf. Inspired by the ChatDev org chart, drawn in 8-bit.
-
 {% include agent-lab.html %}
 
 ## 📘 Teaching Experience
